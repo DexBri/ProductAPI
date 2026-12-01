@@ -1,0 +1,6 @@
+@ProductAPI_HostAddress = http://localhost:5010/swagger
+
+GET {{ProductAPI_HostAddress}}
+Accept: application/json
+
+###
